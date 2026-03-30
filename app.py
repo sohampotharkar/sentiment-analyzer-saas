@@ -5,7 +5,7 @@ from textblob import TextBlob
 st.set_page_config(page_title="Sentiment Analyzer", layout="centered")
 
 # Main title and description
-st.title("Text Sentiment Analyzer SaaS")
+st.title("Sentimently")
 st.write("Enter text below to automatically detect if the tone is Positive, Negative, or Neutral.")
 
 # Create a text input box for the user
